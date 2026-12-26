@@ -36,6 +36,11 @@ class DepartmentDetail(RetrieveUpdateDestroyAPIView):
     serializer_class=DepartmentSerializer
     permission_classes=(IsAdminOrReadOnly,)
 class Students(ListAPIView):
+    pagination_class = StudentPagination
+    filter_backends = [OrderingFilter, SearchFilter, DjangoFilterBackend]
+    search_fields = ['name', 'email', 'created_at']
+    filterset_fields = ['name', 'department__name']
+    ordering_fields = ['name', 'age']
     queryset=Student.objects.all()
     serializer_class=StudentSerializer
     permission_classes=(AllowAny,)
