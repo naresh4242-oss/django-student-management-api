@@ -9,16 +9,16 @@ __. Role - Based Permissions:__ Restricts administrative actions (IsAdminUser) w
 
 __. CRUD Operations:__ Full create ,retrieve, update, and delete support for student records linked to user accounts.
 
-. Filtering: Query parameter filtering powered by django-filter.
+__. Filtering:__ Query parameter filtering powered by django-filter.
 
-TECH Stack :
+__TECH Stack :__
 
-. Language : Python
+__. Language :__ Python
 
-. Framework: Django, Django REST Framework
+__. Framework:__ Django, Django REST Framework
 
-. Authentication : djangorestframework-simpleJWT
+__. Authentication :__ djangorestframework-simpleJWT
 
-. Filtering: django-filter
+__. Filtering:__ django-filter
 
-. Database : SQLite(default for development)
+__. Database :__ SQLite(default for development)
